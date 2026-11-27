@@ -115,8 +115,9 @@ h2 { font-family: var(--display); font-weight: 500; font-size: 30px; letter-spac
 .story .stage { font-size: 11px; text-transform: uppercase; letter-spacing: .1em; color: var(--signal); }
 .story h3 { font-family: var(--display); font-weight: 500; font-size: 23px; letter-spacing: -0.035em; line-height: 1.2; margin: 8px 0 10px; text-wrap: balance; }
 .story p { color: var(--mute); }
+.story p + p { margin-top: 10px; }
 .story .big { display: flex; align-items: baseline; gap: 10px; margin-top: 16px; padding-top: 14px; border-top: 1px dashed var(--hair); }
-.story .big b { min-width: 3.6ch; font-family: var(--display); font-size: 34px; font-weight: 600; letter-spacing: -0.05em; font-variant-numeric: tabular-nums; }
+.story .big b { white-space: nowrap; min-width: 3.6ch; font-family: var(--display); font-size: 34px; font-weight: 600; letter-spacing: -0.05em; font-variant-numeric: tabular-nums; }
 .story .big span { font-size: 11.5px; color: var(--mute); }
 .story blockquote { font-family: var(--hand); font-size: 22px; line-height: 1.25; color: var(--leaf); margin-top: 12px; }
 .demos { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 16px; }
@@ -298,10 +299,11 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
   <div class="stories" id="stories">
     <article class="story" data-stage="0">
       <div class="stage">01 · Listen</div>
-      <h3>450 interviews told me we were building for the wrong people</h3>
-      <p>At Pikvita I was deep in the code when users kept dropping off on the screens meant to convert them. The analytics didn't explain it, so we stopped building and went back to users. What we heard made us rebuild the value proposition around the audience that actually needed it.</p>
-      <blockquote>"We weren't solving the wrong problem. We were solving it for the wrong people."</blockquote>
-      <div class="big"><b data-count="16" data-prefix="12-" data-suffix="%">12-16%</b><span>signup-to-first-order conversion, up from 4-8%</span></div>
+      <h3>450 interviews turned a marketplace into a premium brand</h3>
+      <p>At Pikvita we were signing up every store we could. Supply grew, but users dropped off on the screens meant to convert them, and the analytics couldn't say why. So we paused building and spoke to 450+ pet owners and store owners. The answer wasn't price or range. It was trust: people didn't know what they'd get, or who to turn to if it went wrong.</p>
+      <p>We changed direction from quantity to quality. We kept only 40+ premium stores and rebuilt the product around trust at every touchpoint: curated store profiles and trust signals at discovery, clear pricing and timelines at checkout, live updates on delivery, and real support after it.</p>
+      <blockquote>"We weren't short of stores. We were short of trust."</blockquote>
+      <div class="big"><b data-count="16" data-prefix="12-" data-suffix="%">12-16%</b><span>signup-to-first-order conversion, up from 4-8%, with repeat orders reaching 25-35% of monthly volume</span></div>
     </article>
 
     <article class="story" data-stage="1">
@@ -351,7 +353,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
     <p class="sub">Where I have worked, newest first.</p>
     <div class="log">
       <div class="rel reveal"><div class="v"><span>v6.0</span><em>current</em><span>Apr 2026</span></div><h4>Engineering Lead · <a href="https://samegen.com" target="_blank" rel="noreferrer">SameGen</a> (Edirq)</h4><p>Own the full tech stack across iOS, Android and the API, lead a team of 3, plan every release, track the product metrics that decide what ships next, and run on-call support for the US team.</p></div>
-      <div class="rel reveal"><div class="v"><span>v5.0</span><span>2024 – 2026</span></div><h4>Founder &amp; CTO · <a href="https://pikvita.com" target="_blank" rel="noreferrer">Pikvita</a></h4><p>Built and ran the company: 5k+ downloads, 40+ premium stores across 8 Bangalore locations, repeat orders up to 25-35% of monthly volume.</p>
+      <div class="rel reveal"><div class="v"><span>v5.0</span><span>2024 – 2026</span></div><h4>Founder &amp; CTO · <a href="https://pikvita.com" target="_blank" rel="noreferrer">Pikvita</a></h4><p>Built and ran the company, then led the switch from onboarding every store to a curated network of 40+ premium stores across 8 Bangalore locations, with trust designed into every step from discovery to after-delivery support. 5k+ downloads.</p>
         <div class="field">
           <figure><img src="img/research-booth.jpg" alt="Pikvita 'Free therapy session about shopping' booth" loading="lazy"><figcaption>A "free therapy session about shopping" booth at apartments</figcaption></figure>
           <figure><img src="img/research-apartments.jpg" alt="Aswin interviewing residents at an apartment complex" loading="lazy"><figcaption>User research with residents at Bengaluru apartments</figcaption></figure>
