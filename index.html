@@ -229,6 +229,25 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
   .demos::-webkit-scrollbar { display: none; }
   .demos figure { flex: 0 0 72%; scroll-snap-align: start; }
 }
+
+/* wide layouts */
+@media (min-width: 1000px) {
+  .wrap { max-width: 1160px; padding: 0 40px; }
+  .loop { max-width: 1160px; padding: 0 40px; grid-template-columns: 380px 1fr; gap: 72px; }
+  .hero-grid { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 56px; align-items: start; }
+  .hero-r .agent { margin-top: 70px; }
+  .hero-l h1 { font-size: clamp(42px, 4.6vw, 66px); }
+  .video { grid-template-columns: 420px 1fr; gap: 32px; margin-top: 56px; }
+  .video > div:last-child { max-width: 420px; }
+  .demos { max-width: 600px; }
+  .rel p { max-width: 760px; }
+  .field { grid-template-columns: repeat(6, 1fr); max-width: 900px; }
+  .capstone { display: grid; grid-template-columns: 420px 1fr; column-gap: 28px; align-items: start; }
+  .capstone .cap-img { grid-row: 1 / span 4; margin-bottom: 0; }
+  .cards { grid-template-columns: repeat(4, 1fr); }
+  .beliefs { display: grid; grid-template-columns: 1fr 1fr; column-gap: 40px; }
+  .outside-text { max-width: 760px; }
+}
 </style>
 </head>
 <body>
@@ -249,12 +268,16 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
 <section class="hero" id="top">
   <div class="spot" aria-hidden="true"></div>
   <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-l">
     <div class="status"><img class="avatar" src="avatar.jpg" alt="Aswin Raj" width="44" height="44"><span class="pulse" aria-hidden="true"></span>Engineering Lead at SameGen</div>
     <h1>Product engineer.<br>I own the whole loop:<br><span class="cycle" id="cycle"><span class="now">listen.</span><span>spec.</span><span>build.</span><span>ship.</span><span>measure.</span></span></h1>
     <p class="lede">
       Former founder, now leading engineering at <a href="https://samegen.com" target="_blank" rel="noreferrer">SameGen</a>, which reached 1,600+ members in its first 2 weeks with no paid marketing. My team of 3 ships through an AI workflow I built. Ask how.
     </p>
 
+      </div>
+      <div class="hero-r">
     <div class="agent" id="agent">
       <div class="agent-top"><span>●</span> Ask my agents <span class="k">pick a workflow</span></div>
       <div class="chips" role="group" aria-label="Questions">
@@ -271,6 +294,8 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
     </div>
     <div class="agent-note">These are the workflows my team ships through every day.</div>
 
+      </div>
+    </div>
     <div class="video">
       <div class="vframe"><iframe src="https://www.loom.com/embed/9df8f83dec624acf8b6ff4a16aed0d9b?hide_owner=true&hide_share=true&hide_title=true&hideEmbedTopBar=true" title="Aswin Raj, 2-minute intro" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen webkitallowfullscreen></iframe></div>
       <div><h3>Or hear it from me in 2 minutes</h3><p class="lede" style="margin-top:4px">The short version, the Pikvita pivot, and what I'm looking for. No fluff.</p><a class="loom-link" href="https://www.loom.com/share/9df8f83dec624acf8b6ff4a16aed0d9b" target="_blank" rel="noreferrer">Not playing? Watch on Loom ↗</a></div>
