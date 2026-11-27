@@ -121,7 +121,7 @@ h2 { font-family: var(--display); font-weight: 500; font-size: 30px; letter-spac
 .story .big b { white-space: nowrap; min-width: 3.6ch; font-family: var(--display); font-size: 34px; font-weight: 600; letter-spacing: -0.05em; font-variant-numeric: tabular-nums; }
 .story .big span { flex: 1 1 180px; min-width: 0; font-size: 11.5px; color: var(--mute); }
 .story blockquote { font-family: var(--hand); font-size: 22px; line-height: 1.25; color: var(--leaf); margin-top: 12px; }
-.demos { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 16px; }
+.demos { display: grid; grid-template-columns: repeat(2, minmax(0, 210px)); gap: 18px; margin-top: 16px; }
 .demos figure { margin: 0; }
 .phone { background: #111; border-radius: 28px; padding: 6px; box-shadow: 0 20px 40px -24px color-mix(in srgb, var(--ink) 60%, transparent); }
 .phone video { display: block; width: 100%; aspect-ratio: 1206/2622; object-fit: cover; border-radius: 22px; background: #fff; }
@@ -228,7 +228,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
 @media (max-width: 640px) {
   .demos { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px; margin-left: -4px; padding: 4px 4px 10px; scrollbar-width: none; }
   .demos::-webkit-scrollbar { display: none; }
-  .demos figure { flex: 0 0 72%; scroll-snap-align: start; }
+  .demos figure { flex: 0 0 min(60%, 230px); scroll-snap-align: start; }
 }
 
 /* wide layouts */
@@ -240,7 +240,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
   .hero-l h1 { font-size: clamp(40px, 4.3vw, 60px); }
   .video { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; margin-top: 64px; }
   .video > div:last-child { max-width: 420px; }
-  .demos { max-width: 600px; }
+  .demos { grid-template-columns: repeat(2, minmax(0, 230px)); gap: 22px; }
   .rel p { max-width: 760px; }
   .field { grid-template-columns: repeat(6, 1fr); max-width: 900px; }
   .capstone { display: grid; grid-template-columns: 380px 1fr; column-gap: 28px; align-items: start; }
