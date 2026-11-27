@@ -116,9 +116,9 @@ h2 { font-family: var(--display); font-weight: 500; font-size: 30px; letter-spac
 .story h3 { font-family: var(--display); font-weight: 500; font-size: 23px; letter-spacing: -0.035em; line-height: 1.2; margin: 8px 0 10px; text-wrap: balance; }
 .story p { color: var(--mute); }
 .story p + p { margin-top: 10px; }
-.story .big { display: flex; align-items: baseline; gap: 10px; margin-top: 16px; padding-top: 14px; border-top: 1px dashed var(--hair); }
+.story .big { display: flex; flex-wrap: wrap; row-gap: 4px; align-items: baseline; gap: 10px; margin-top: 16px; padding-top: 14px; border-top: 1px dashed var(--hair); }
 .story .big b { white-space: nowrap; min-width: 3.6ch; font-family: var(--display); font-size: 34px; font-weight: 600; letter-spacing: -0.05em; font-variant-numeric: tabular-nums; }
-.story .big span { font-size: 11.5px; color: var(--mute); }
+.story .big span { flex: 1 1 180px; min-width: 0; font-size: 11.5px; color: var(--mute); }
 .story blockquote { font-family: var(--hand); font-size: 22px; line-height: 1.25; color: var(--leaf); margin-top: 12px; }
 .demos { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 16px; }
 .demos figure { margin: 0; }
@@ -303,7 +303,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
       <p>At Pikvita we were signing up every store we could. Supply grew, but users dropped off on the screens meant to convert them, and the analytics couldn't say why. So we paused building and spoke to 450+ pet owners and store owners. The answer wasn't price or range. It was trust: people didn't know what they'd get, or who to turn to if it went wrong.</p>
       <p>We changed direction from quantity to quality. We kept only 40+ premium stores and rebuilt the product around trust at every touchpoint: curated store profiles and trust signals at discovery, clear pricing and timelines at checkout, live updates on delivery, and real support after it.</p>
       <blockquote>"We weren't short of stores. We were short of trust."</blockquote>
-      <div class="big"><b data-count="16" data-prefix="12-" data-suffix="%">12-16%</b><span>signup-to-first-order conversion, up from 4-8%, with repeat orders reaching 25-35% of monthly volume</span></div>
+      <div class="big"><b data-count="3" data-suffix="×">3×</b><span>signup-to-first-order conversion after the switch to premium, with repeat orders reaching 25-35% of monthly volume</span></div>
     </article>
 
     <article class="story" data-stage="1">
