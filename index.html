@@ -55,6 +55,7 @@ header .wrap { display: flex; justify-content: space-between; align-items: cente
 .pulse { width: 7px; height: 7px; border-radius: 50%; background: var(--leaf); box-shadow: 0 0 0 0 color-mix(in srgb, var(--leaf) 50%, transparent); animation: pulse 2s infinite; }
 @keyframes pulse { 70% { box-shadow: 0 0 0 8px transparent; } 100% { box-shadow: 0 0 0 0 transparent; } }
 h1 { font-family: var(--display); font-weight: 500; font-size: clamp(38px, 7vw, 64px); line-height: 1.02; letter-spacing: -0.05em; text-wrap: balance; }
+.loopword { white-space: nowrap; }
 .cycle { display: inline-grid; color: var(--signal); vertical-align: bottom; overflow: hidden; }
 .cycle span { grid-area: 1 / 1; text-align: left; transition: transform .45s cubic-bezier(.2,.8,.2,1), opacity .45s; transform: translateY(60%); opacity: 0; }
 .cycle span.now { transform: none; opacity: 1; }
@@ -232,17 +233,17 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
 
 /* wide layouts */
 @media (min-width: 1000px) {
-  .wrap { max-width: 1160px; padding: 0 40px; }
-  .loop { max-width: 1160px; padding: 0 40px; grid-template-columns: 380px 1fr; gap: 72px; }
-  .hero-grid { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 56px; align-items: start; }
-  .hero-r .agent { margin-top: 70px; }
-  .hero-l h1 { font-size: clamp(42px, 4.6vw, 66px); }
-  .video { grid-template-columns: 420px 1fr; gap: 32px; margin-top: 56px; }
+  .wrap { max-width: 1060px; padding: 0 40px; }
+  .loop { max-width: 1060px; padding: 0 40px; grid-template-columns: 340px 1fr; gap: 64px; }
+  .hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; align-items: center; }
+  .hero-r .agent { margin-top: 0; }
+  .hero-l h1 { font-size: clamp(40px, 4.3vw, 60px); }
+  .video { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; margin-top: 64px; }
   .video > div:last-child { max-width: 420px; }
   .demos { max-width: 600px; }
   .rel p { max-width: 760px; }
   .field { grid-template-columns: repeat(6, 1fr); max-width: 900px; }
-  .capstone { display: grid; grid-template-columns: 420px 1fr; column-gap: 28px; align-items: start; }
+  .capstone { display: grid; grid-template-columns: 380px 1fr; column-gap: 28px; align-items: start; }
   .capstone .cap-img { grid-row: 1 / span 4; margin-bottom: 0; }
   .cards { grid-template-columns: repeat(4, 1fr); }
   .beliefs { display: grid; grid-template-columns: 1fr 1fr; column-gap: 40px; }
@@ -271,7 +272,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
     <div class="hero-grid">
       <div class="hero-l">
     <div class="status"><img class="avatar" src="avatar.jpg" alt="Aswin Raj" width="44" height="44"><span class="pulse" aria-hidden="true"></span>Engineering Lead at SameGen</div>
-    <h1>Product engineer.<br>I own the whole loop:<br><span class="cycle" id="cycle"><span class="now">listen.</span><span>spec.</span><span>build.</span><span>ship.</span><span>measure.</span></span></h1>
+    <h1>Product engineer.<br>I own the whole <span class="loopword">loop:&nbsp;<span class="cycle" id="cycle"><span class="now">listen.</span><span>spec.</span><span>build.</span><span>ship.</span><span>measure.</span></span></span></h1>
     <p class="lede">
       Former founder, now leading engineering at <a href="https://samegen.com" target="_blank" rel="noreferrer">SameGen</a>, which reached 1,600+ members in its first 2 weeks with no paid marketing. My team of 3 ships through an AI workflow I built. Ask how.
     </p>
